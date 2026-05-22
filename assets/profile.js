@@ -23,7 +23,7 @@ const discordId = '702780101661687840';
 let audioInitialized = false;
 let bgAudio = null;
 
-const loveLetterText = `Hi, gusto ko lang sabihin lahat ng bagay na matagal ko nang gustong ilabas pero minsan hindi ko masabi nang maayos. Alam mo naman siguro na sobrang importante mo sakin, pero feeling ko hindi sapat yung simpleng “I like you” para ma explain kung gaano ka kalaki yung epekto mo sa buhay ko.
+const loveLetterText = `Hi, gusto ko lang sabihin lahat ng bagay na gusto kong ilabas pero minsan hindi ko masabi nang maayos. Alam mo naman siguro na sobrang importante mo sakin, pero feeling ko hindi sapat yung simpleng “I like you” para ma explain kung gaano ka kalaki yung epekto mo sa buhay ko.
 
 Ever since dumating ka, ang daming nagbago sakin. You became one of the reasons why my days feel lighter and happier. Kahit simpleng usap lang natin, random updates, kulitan, or kahit simpleng presence mo lang, it already means so much to me. Hindi mo siguro namamalayan, pero ang dali mong magbigay ng comfort at peace sakin.
 
