@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="assets/profile.css">
+</head>
+<body>
+    <div id="overlay" class="overlay">
+        <video id="snow-video" class="snow-video" autoplay muted loop playsinline>
+            <source src="assets/snow.mp4" type="video/mp4">
+        </video>
+        <div class="overlay-content">
+            <div class="overlay-title">CLICK TO ENTER</div>
+            <div class="overlay-subtitle"> MADE BY RALPH </div>
+        </div>
+    </div>
+
+    <div class="profile-bg" id="profile-bg">
+        <video id="bg-video" autoplay muted loop style="display: none;"></video>
+    </div>
+
+    <div id="flower-fall" class="flower-fall"></div>
+
+    <div id="letter-screen" class="letter-screen hidden">
+        <div id="letter-envelope" class="letter-envelope">
+            <div class="letter-envelope-flap"></div>
+            <div class="letter-paper">
+                <div id="letter-text" class="letter-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="audio-player" class="audio-player hidden">
+        <div class="audio-header">
+            <div class="audio-meta">
+                <div class="audio-cover" id="audio-cover"></div>
+                <div class="audio-meta-text">
+                    <div class="audio-title" id="audio-title">Photograph</div>
+                    <div class="audio-artist" id="audio-artist">Ed Sheeran</div>
+                </div>
+            </div>
+            <button id="audio-menu" class="audio-menu"><i class="fa-solid fa-ellipsis"></i></button>
+        </div>
+        <div class="audio-controls">
+            <button id="audio-prev" class="audio-btn"><i class="fa-solid fa-backward-step"></i></button>
+            <button id="audio-play" class="audio-btn"><i class="fa-solid fa-play"></i></button>
+            <button id="audio-next" class="audio-btn"><i class="fa-solid fa-forward-step"></i></button>
+            <input id="audio-volume" class="audio-volume" type="range" min="0" max="1" step="0.01" value="0.3">
+        </div>
+    </div>
+
+    <script src="assets/profile.js"></script>
+    <script src="assets/snow.js"></script>
+</body>
+</html>
